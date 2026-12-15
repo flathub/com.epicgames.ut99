@@ -10,7 +10,9 @@ finish-args:
   - --socket=x11
   - --share=ipc
   - --share=network
-  - --device=all
+  - --device=dri
+  - --device=input
+  - --device-if=all:!has-input-device
   - --persist=.utpg
 
 modules:
